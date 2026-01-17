@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "965104380699",
+    "project_id": "kirana-4087c",
+    "storage_bucket": "kirana-4087c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:965104380699:android:2fa01048c3adc34ff681be",
+        "android_client_info": {
+          "package_name": "com.example.kirana"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0DN6NKL1fQqSJ5eQYCRzthLXUS2ZEPQ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
